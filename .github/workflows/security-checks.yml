@@ -4,11 +4,15 @@ on:
   push:
     branches: [ main ]
   pull_request:
-    branches: [ main ]
+    branches: [ main, 'lote/**' ]
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency:
+  group: security-checks-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   security-checks:
