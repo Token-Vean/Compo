@@ -18,6 +18,10 @@ Compo es una aplicación local en beta. Está diseñada para ejecutarse en `127.
 - Tiempo de generación elevado en hardware limitado.
 - Falta de un modelo descargado en Ollama.
 
+## Comunicar una vulnerabilidad
+
+Use un [informe privado en GitHub](https://github.com/Token-Vean/Compo/security/advisories/new), que solo verán el mantenedor y quien lo envía. No abra un issue público ni adjunte documentos reales.
+
 ## Contacto
 
 Para comunicar incidencias, contactar a través de:
